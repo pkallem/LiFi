@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Li-Fi: Sending text with light">
+  <rect width="1200" height="300" rx="20" fill="#0b1030"/>
+  <g fill="none" stroke="#ffd166" stroke-width="2">
+    <circle cx="1040" cy="150" r="50" opacity=".8"/><circle cx="1040" cy="150" r="95" opacity=".45"/><circle cx="1040" cy="150" r="140" opacity=".2"/>
+  </g>
+  <rect x="80" y="80" width="60" height="6" fill="#ffd166"/>
+  <text x="80" y="175" font-family="Helvetica, Arial, sans-serif" font-size="80" font-weight="700" fill="#fff">Li-Fi</text>
+  <text x="80" y="225" font-family="Helvetica, Arial, sans-serif" font-size="28" fill="#ffd166">Sending text with light</text>
+</svg>
